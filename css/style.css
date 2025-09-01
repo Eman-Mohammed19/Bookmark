@@ -1,0 +1,113 @@
+:root{
+    --font1: "Pacifico", cursive;
+    --font2 : "Righteous", cursive;
+}
+*::selection{
+    background-color:#FEC260;
+}
+main{
+        min-height: 100vh;
+    background-color: #f7ecde;
+}
+main h1{
+  font-size: 50px;
+  width: fit-content;
+  font-family:var(--font1);
+    color: #352e28;
+    position: relative;
+    z-index: 1;
+}
+main h1::before{
+    content: '';
+    width: 100%;
+    height: 15%;
+    background-color: #fec260;
+    position: absolute;
+       bottom: 0;
+       right: 0;
+       z-index: -1;
+}
+main h1:hover::before{
+    height: 30%;
+}
+main span{
+    font-family: var(--font2);
+    font-size: 25px;
+    background-image: linear-gradient(to right, #3ca55c, #b5ac49);
+    background-clip: text;
+    color: transparent;
+    margin-top: 3rem;
+}
+.head{
+font-size: 40px;
+}
+.dots{
+    border-top: #352e28 dotted 2px;
+}
+.form-label{
+    font-weight: bold;
+}
+.buttn{
+    background-color: #d1512d;
+    border: #d1512d 1px solid;
+    color: #f7ecde;
+}
+.buttn:hover{
+    background-color:  #a03315;
+    border: #a03315 solid 1px;
+    color: #f7ecde;
+}
+.form-control:focus{
+    border-color: #d99c39;
+    box-shadow: 0 0 0 0.25rem #fec26055;
+}
+.btn-visit{
+    background-color: #8a9e23;
+    border-color: #8a9e23;
+    a{text-decoration: none;
+    color: white;}
+}
+.btn-visit:hover{
+    background-color: #6e8018;
+    border-color: #6e8018;
+}
+.modal-icon{
+    color: #a03315;
+}
+.circle{
+    border: 2px solid #a03315;
+    border-radius: 50%;
+    width: fit-content;
+}
+.circle1-top{
+    background-color:#a03315;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+}
+.circle2-top{
+    background-color:yellow;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+}
+.circle3-top{
+    background-color:green;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+}
+.ft{
+    font-family: "Bree Serif", serif;
+}
+#modaal{
+    inset: 0px;
+  z-index: 55;
+}
+.makan{
+    width: 50%;
+    background-color: #f7ecde;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+}

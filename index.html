@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmark</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&family=Righteous&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&family=Righteous&display=swap" rel="stylesheet">                
+     <link rel="stylesheet" href="css/all.min.css">
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/media.css">
+</head>
+<body>
+    <main>
+      <!-- Full screen modal -->
+<section class="position-relative ">
+  <div class="modal-lg pt-4 pb-3 d-none position-absolute " id="modaal">
+
+<div class="position-fixed makan bg-white shadow pt-5 pb-4">
+  <div class="container" >
+      <div class="mb-3 d-flex justify-content-between">
+      <div class="d-flex "><div class="circle1-top mx-1"></div>
+      <div class="circle2-top mx-1"></div>
+      <div class="circle3-top mx-1"></div></div>
+      <div><div><i class="fa-solid fa-xmark fw-bold" onclick="closeModal()"></i></div></div>
+   </div>
+  <h2 class="fs-4 ft">Site Name or Url is not valid, Please follow the rules below :</h2>
+   <div class="row mb-2">
+    <div class="col-2">
+        <div class="modal-icon  circle p-1 me-2 "><i class="fa-solid fa-arrow-right"></i>
+</div>
+    </div>
+    <div class="col-10">
+       <div> <h4 class="fw-normal fs-5">Site name must contain at least 3 characters</h4></div>
+    </div>
+    </div>
+<div class="row">
+      <div class="col-2">
+         <div class="modal-icon  circle p-1 me-2 "><i class="fa-solid fa-arrow-right"></i></div>
+</div>
+   <div class="col-10">
+        <div> <h4 class="fw-normal fs-5">Site URL must be a valid one</h4></div>
+ </div>
+    </div>
+ 
+
+    </div>
+  </div>
+ 
+</div>
+</div>
+</section>
+      <section class="min-vh-100">
+         <div class="container">
+          <div class="text-center m-auto pt-5"> <h1 class="fa-bold mb-4 d-inline pt-5">Bookmarker</h1></div>
+          <div class="dots text-center mb-4 mt-5"></div>
+           <div class="text-center mb-5 head"><span><i class="fa-solid fa-bookmark"></i><span>Bookmark your favorite sites</span><i class="fa-solid fa-bookmark"></i></span></div>
+          <div class="mb-3">
+  <label for="siteName" class="form-label"><i class="fa-solid fa-book-bookmark pe-3" ></i>Site Name</label>
+  <input type="text" class="form-control"  placeholder="Bookmark Name" id="siteName" oninput="validateSite(this)">
+</div>
+          <div class="mb-3">
+  <label for="siteUrl" class="form-label"><i class="fa-solid fa-link pe-3" ></i>Site URL</label>
+  <input type="url" class="form-control"  placeholder="Website URL" id="siteUrl" oninput="validateSite(this)">
+</div>
+<div class="text-center mb-4">
+    <button class="buttn btn px-5" onclick="addTable()">Submit</button>
+</div>
+<div class="dots text-center mb-4"></div>
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">Index</th>
+      <th scope="col">Website Name</th>
+      <th scope="col">Visit</th>
+      <th scope="col" >Delete</th>
+    </tr>
+  </thead>
+  <tbody id="table"></tbody>
+  
+</table>
+       </div>
+      </section>
+
+
+     
+    </main>
+    <script src="js/bootstrap.bundle.min.js"></script> 
+    <script src="js/main.js"></script>
+</body>
+</html>
